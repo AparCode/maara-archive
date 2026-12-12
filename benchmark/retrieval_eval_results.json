@@ -1,0 +1,247 @@
+{
+  "corpus": "benchmark/cases source files",
+  "ground_truth": "Any chunk from each case's buggy_file is relevant",
+  "query_count": 20,
+  "chunk_count": 29,
+  "metrics": {
+    "dense": {
+      "recall@5": 1.0,
+      "mrr": 0.9625
+    },
+    "lexical_bm25": {
+      "recall@5": 1.0,
+      "mrr": 0.7266666666666667
+    },
+    "hybrid_rrf": {
+      "recall@5": 1.0,
+      "mrr": 0.8766666666666667
+    }
+  },
+  "top5_failures": {
+    "dense": [],
+    "lexical_bm25": [],
+    "hybrid_rrf": []
+  },
+  "rows": [
+    {
+      "case_id": "case_01",
+      "query": "The add function returns the wrong result because it subtracts instead of adds.",
+      "expected_file": "case_01.py",
+      "dense_rank": 1,
+      "lexical_rank": 4,
+      "hybrid_rank": 2,
+      "dense_top5": true,
+      "lexical_top5": true,
+      "hybrid_top5": true
+    },
+    {
+      "case_id": "case_02",
+      "query": "The multiply function always returns zero regardless of input.",
+      "expected_file": "case_02.py",
+      "dense_rank": 1,
+      "lexical_rank": 1,
+      "hybrid_rank": 1,
+      "dense_top5": true,
+      "lexical_top5": true,
+      "hybrid_top5": true
+    },
+    {
+      "case_id": "case_03",
+      "query": "The is_even function returns True for odd numbers and False for even numbers \u2014 the logic is inverted.",
+      "expected_file": "case_03.py",
+      "dense_rank": 1,
+      "lexical_rank": 4,
+      "hybrid_rank": 1,
+      "dense_top5": true,
+      "lexical_top5": true,
+      "hybrid_top5": true
+    },
+    {
+      "case_id": "case_04",
+      "query": "The get_first_element function crashes with IndexError on empty lists instead of returning None.",
+      "expected_file": "case_04.py",
+      "dense_rank": 1,
+      "lexical_rank": 1,
+      "hybrid_rank": 1,
+      "dense_top5": true,
+      "lexical_top5": true,
+      "hybrid_top5": true
+    },
+    {
+      "case_id": "case_05",
+      "query": "The celsius_to_fahrenheit function uses the wrong formula and returns incorrect temperatures.",
+      "expected_file": "case_05.py",
+      "dense_rank": 1,
+      "lexical_rank": 1,
+      "hybrid_rank": 1,
+      "dense_top5": true,
+      "lexical_top5": true,
+      "hybrid_top5": true
+    },
+    {
+      "case_id": "case_06",
+      "query": "The count_words function counts characters instead of words.",
+      "expected_file": "case_06.py",
+      "dense_rank": 1,
+      "lexical_rank": 4,
+      "hybrid_rank": 5,
+      "dense_top5": true,
+      "lexical_top5": true,
+      "hybrid_top5": true
+    },
+    {
+      "case_id": "case_07",
+      "query": "The fibonacci function returns incorrect values because the base cases are wrong.",
+      "expected_file": "case_07.py",
+      "dense_rank": 1,
+      "lexical_rank": 1,
+      "hybrid_rank": 1,
+      "dense_top5": true,
+      "lexical_top5": true,
+      "hybrid_top5": true
+    },
+    {
+      "case_id": "case_08",
+      "query": "The flatten_list function only flattens one level deep instead of fully flattening nested lists.",
+      "expected_file": "case_08.py",
+      "dense_rank": 1,
+      "lexical_rank": 3,
+      "hybrid_rank": 1,
+      "dense_top5": true,
+      "lexical_top5": true,
+      "hybrid_top5": true
+    },
+    {
+      "case_id": "case_09",
+      "query": "The binary_search function always returns -1 because the comparison operators are wrong.",
+      "expected_file": "case_09.py",
+      "dense_rank": 1,
+      "lexical_rank": 1,
+      "hybrid_rank": 1,
+      "dense_top5": true,
+      "lexical_top5": true,
+      "hybrid_top5": true
+    },
+    {
+      "case_id": "case_10",
+      "query": "The remove_duplicates function removes all occurrences of duplicate values instead of keeping one.",
+      "expected_file": "case_10.py",
+      "dense_rank": 1,
+      "lexical_rank": 4,
+      "hybrid_rank": 1,
+      "dense_top5": true,
+      "lexical_top5": true,
+      "hybrid_top5": true
+    },
+    {
+      "case_id": "case_11",
+      "query": "The is_palindrome function fails on strings with spaces and mixed case like 'Race car'.",
+      "expected_file": "case_11.py",
+      "dense_rank": 1,
+      "lexical_rank": 1,
+      "hybrid_rank": 1,
+      "dense_top5": true,
+      "lexical_top5": true,
+      "hybrid_top5": true
+    },
+    {
+      "case_id": "case_12",
+      "query": "The group_by function groups items incorrectly \u2014 it overwrites existing groups instead of appending to them.",
+      "expected_file": "case_12.py",
+      "dense_rank": 1,
+      "lexical_rank": 1,
+      "hybrid_rank": 1,
+      "dense_top5": true,
+      "lexical_top5": true,
+      "hybrid_top5": true
+    },
+    {
+      "case_id": "case_13",
+      "query": "The calculate_grade function has off-by-one errors in the grade boundaries.",
+      "expected_file": "case_13.py",
+      "dense_rank": 4,
+      "lexical_rank": 2,
+      "hybrid_rank": 3,
+      "dense_top5": true,
+      "lexical_top5": true,
+      "hybrid_top5": true
+    },
+    {
+      "case_id": "case_14",
+      "query": "The merge_sorted_lists function fails when one list is empty and produces wrong order on equal elements.",
+      "expected_file": "case_14.py",
+      "dense_rank": 1,
+      "lexical_rank": 2,
+      "hybrid_rank": 2,
+      "dense_top5": true,
+      "lexical_top5": true,
+      "hybrid_top5": true
+    },
+    {
+      "case_id": "case_15",
+      "query": "The parse_csv_line function incorrectly handles quoted fields containing commas.",
+      "expected_file": "case_15.py",
+      "dense_rank": 1,
+      "lexical_rank": 1,
+      "hybrid_rank": 1,
+      "dense_top5": true,
+      "lexical_top5": true,
+      "hybrid_top5": true
+    },
+    {
+      "case_id": "case_16",
+      "query": "The LRU cache implementation evicts the wrong item \u2014 it removes the most recently used instead of least recently used.",
+      "expected_file": "case_16.py",
+      "dense_rank": 1,
+      "lexical_rank": 5,
+      "hybrid_rank": 1,
+      "dense_top5": true,
+      "lexical_top5": true,
+      "hybrid_top5": true
+    },
+    {
+      "case_id": "case_17",
+      "query": "The tokenizer function fails on edge cases: empty strings, multiple spaces, and strings with only punctuation.",
+      "expected_file": "case_17.py",
+      "dense_rank": 1,
+      "lexical_rank": 1,
+      "hybrid_rank": 1,
+      "dense_top5": true,
+      "lexical_top5": true,
+      "hybrid_top5": true
+    },
+    {
+      "case_id": "case_18",
+      "query": "The graph depth-first search returns nodes in wrong order and misses disconnected components.",
+      "expected_file": "case_18.py",
+      "dense_rank": 1,
+      "lexical_rank": 1,
+      "hybrid_rank": 1,
+      "dense_top5": true,
+      "lexical_top5": true,
+      "hybrid_top5": true
+    },
+    {
+      "case_id": "case_19",
+      "query": "The rate limiter allows too many requests through because it uses the wrong time window calculation.",
+      "expected_file": "case_19.py",
+      "dense_rank": 1,
+      "lexical_rank": 1,
+      "hybrid_rank": 1,
+      "dense_top5": true,
+      "lexical_top5": true,
+      "hybrid_top5": true
+    },
+    {
+      "case_id": "case_20",
+      "query": "The expression evaluator incorrectly handles operator precedence for mixed addition and multiplication.",
+      "expected_file": "case_20.py",
+      "dense_rank": 1,
+      "lexical_rank": 1,
+      "hybrid_rank": 1,
+      "dense_top5": true,
+      "lexical_top5": true,
+      "hybrid_top5": true
+    }
+  ]
+}
